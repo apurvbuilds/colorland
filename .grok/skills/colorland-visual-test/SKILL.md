@@ -15,7 +15,7 @@ Read `references/screens.md` in this skill directory before clicking. It has the
 ## Target
 
 - Default production: `https://colorland.space/`
-- Default local: `http://127.0.0.1:5173/` (Vite `npm run dev`). If the port is taken, use the URL Vite prints.
+- Default local: `http://127.0.0.1:5173/` (Vite `pnpm run dev`). If the port is taken, use the URL Vite prints.
 - If the user names `prod`, `local`, or a URL, use that. Unreleased CSS/JS changes must be tested locally.
 
 This is a single-page app. There are no client routes except `public/404.html` (production Netlify 404). Color vs Letters and studios are shown/hidden in `index.html`.

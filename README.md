@@ -22,15 +22,15 @@ Vite, plain HTML, CSS, and JavaScript. No framework. Hosted on Netlify at [color
 ## Run it
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 Open the URL Vite prints, usually `http://127.0.0.1:5173/`.
 
 ```bash
-npm run build
-npm run preview
+pnpm run build
+pnpm run preview
 ```
 
-`npm run build` writes the static site to `dist/`.
+`pnpm run build` writes the static site to `dist/`.
